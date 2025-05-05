@@ -7,3 +7,5 @@
 - Load the trace from your friend with spt_trace_import (⚠️ this will override the current trace ⚠️)
 
 test
+
+test2!
