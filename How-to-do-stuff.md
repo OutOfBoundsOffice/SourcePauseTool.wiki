@@ -5,3 +5,5 @@
 - Scrub through the trace with "bind mwheeldown spt_trace_prev_tick; bind mwheelup spt_trace_next_tick", or use spt_trace_set_tick
 - Save the trace to show your friend(s) with spt_trace_export
 - Load the trace from your friend with spt_trace_import (⚠️ this will override the current trace ⚠️)
+
+test
