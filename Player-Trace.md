@@ -1,4 +1,3 @@
-# Trace
 - Start recording with spt_trace_start (⚠️ this will override the current trace ⚠️)
 - Stop recording with spt_trace_stop
 - View the trace with spt_draw_trace & spt_hud_trace
